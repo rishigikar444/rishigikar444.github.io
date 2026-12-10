@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ef">
+  <title>Rushikesh Gaikar — Computer Vision &amp; ML Privacy</title>
+  <meta name="description" content="Rushikesh Gaikar studies privacy in federated vision models at IISc Bengaluru and builds medical imaging tools. Explore his projects, experience, and IEEE papers.">
+  <meta property="og:title" content="Rushikesh Gaikar — Research &amp; Engineering">
+  <meta property="og:description" content="Computer vision, ML privacy, and medical imaging. Research at IISc Bengaluru, engineering at GlobalLogic, and published work.">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="preload" href="assets/fonts/instrument-serif-normal-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/index.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#archive">Skip to the work index</a>
+  <header class="masthead"><div class="frame mast">
+    <a class="brand" href="#top" aria-label="Rushikesh Gaikar home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Rushikesh Gaikar</span></a>
+    <nav class="main-nav" aria-label="Portfolio"><a href="#selected-work">Work</a><a href="#experience">Experience</a><a href="#publications">Papers</a><a href="#biography">About</a><a href="#contact">Contact</a></nav>
+    <button type="button" id="search-open" class="search-open js-control" aria-label="Search the portfolio" aria-haspopup="dialog"><span class="search-icon" aria-hidden="true"></span><span class="search-label">Search</span><kbd>/</kbd></button>
+  </div></header>
+  <main class="frame">
+    <section class="cover" aria-labelledby="cover-title">
+      <div class="cover-copy">
+        <p class="eyebrow"><span class="square" aria-hidden="true"></span> Computer vision &nbsp;/&nbsp; ML privacy</p>
+        <h1 id="cover-title">I study what<br>models <em>reveal</em><br>and what they <em>miss.</em></h1>
+        <p class="dek">At IISc, I study what a vision model’s updates can reveal about private training images. At GlobalLogic, I built tools that take a radiologist’s click on a CT scan through 3D segmentation, measurement, and report drafting.</p>
+        <div class="hero-actions"><a class="primary" href="#selected-work">Explore my work <span class="arrow down" aria-hidden="true"></span></a><a class="text-link" href="#publications">Read my papers <span class="arrow right" aria-hidden="true"></span></a></div>
+      </div>
+      <figure class="plate" aria-label="Illustrated sampling comparison">
+        <div class="plate-image comparison" id="comparison">
+          <img id="plate-photo" src="assets/plate-1.webp" width="1344" height="928" alt="Thin vermilion leaves twist into a ring. The ridges disappear when the image is sampled at a lower resolution." fetchpriority="high">
+          <img class="sampled" id="sampled-photo" src="assets/sampled.webp" width="1344" height="928" alt="">
+          <span class="image-label label-left">Original render</span><span class="image-label label-right">48 px wide</span>
+          <span class="split-line" aria-hidden="true"><i>‹ ›</i></span>
+          <input class="compare-range js-control" id="resolution-range" type="range" min="0" max="100" value="73" aria-label="Position of divider between original and downsampled image" aria-valuetext="73 percent original">
+        </div>
+        <figcaption>
+          <div class="caption-copy" aria-live="polite"><span class="mono" id="plate-num">Fig. 01</span><span class="caption-rule"></span><span id="plate-name">Radial binding</span></div>
+          <div class="plate-controls js-control"><button type="button" id="plate-prev" aria-label="Previous cover view"><span class="arrow left" aria-hidden="true"></span></button><button type="button" id="plate-next" aria-label="Next cover view"><span class="arrow right" aria-hidden="true"></span></button></div>
+        </figcaption>
+        <p class="compare-hint js-control">Drag the divider to see which edges survive downsampling.</p>
+      </figure>
+    </section>
+    <section class="features" id="selected-work" aria-labelledby="feature-heading">
+      <div class="section-heading"><h2 id="feature-heading">Selected work<span>.</span></h2><a class="text-link" href="#archive">Full index <span class="arrow down" aria-hidden="true"></span></a></div>
+      <div class="case-grid">
+        <a class="case" href="#iisc"><img src="assets/fidelity-study.webp" width="1152" height="452" alt="An illustration compares a reference patch of the cover with the same patch after downsampling." loading="lazy"><div class="case-content"><p class="eyebrow"><span class="square" aria-hidden="true"></span>IISc Bengaluru · Research</p><h3>When does a reconstruction tell the truth?</h3><p>A sharp image can contain a detail that was never in the original. I study how to tell the difference.</p><span class="case-link">Read research notes <span class="arrow right" aria-hidden="true"></span></span></div></a>
+        <a class="case" href="#radiology"><img src="assets/volume-study.webp" width="1152" height="452" alt="Geometric schematic of a selected region intersecting axial, coronal, and sagittal planes." loading="lazy"><div class="case-content"><p class="eyebrow"><span class="square" aria-hidden="true"></span>GlobalLogic · Medical imaging</p><h3>When a report misses the lesion.</h3><p>We gave a reporting model the scan views and the measurements. It still left out the finding I’d selected.</p><span class="case-link">Read the case study <span class="arrow right" aria-hidden="true"></span></span></div></a>
+      </div>
+    </section>
+    <section class="archive" id="archive" aria-labelledby="archive-title">
+      <div class="archive-heading"><h2 id="archive-title">The work index<span>.</span></h2><nav class="filters js-control" aria-label="Browse the index"><a href="#projects">Projects <small>16</small></a><a href="#experience">Experience <small>5</small></a><a href="#publications">Papers <small>2</small></a><a href="#profile">Profile <small>5</small></a></nav></div>
+      <section class="collection" id="projects" aria-labelledby="projects-name"><h3 class="collection-title" id="projects-name">Projects</h3>
+        <article class="record" id="deepbindx" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Graph learning</span><div class="record-copy">
+              <p class="record-meta">Scientific ML · IEEE ICCTWC 2026</p><h4>DeepBindX</h4><p class="record-blurb">I led the design and evaluation of a drug–target affinity model. Our app lets a reader inspect the molecular relationships behind a ranked candidate.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Graph learning</div><div class="notes-body"><p>I proposed the project and led its design, implementation, and evaluation under Prof. Amruta Mankawade’s guidance. We represented molecules as graphs and proteins with language-model embeddings, then used cross-attention to model relationships between atoms and protein residues. The Streamlit app lets a user run a prediction, inspect relationships in a knowledge graph, and explore ranked candidates. The project also led me to investigate how benchmark design affects apparent generalization to unfamiliar molecules or proteins.</p><p><strong>Tools and data</strong> · Python, PyTorch, PyTorch Geometric, RDKit, protein language models including ProtBERT/ESM, Streamlit, KIBA, Davis, BindingDB, and PDBbind.</p><a class="text-link" href="https://doi.org/10.1109/ICCTWC68241.2026.11583745">Read the IEEE paper <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article>
+        <article class="record" id="legalai" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Legal NLP</span><div class="record-copy">
+              <p class="record-meta">Information retrieval · IEEE ETFI 2026</p><h4>LegalAI</h4><p class="record-blurb">We combined keyword and semantic search so a reader could trace a generated answer back to the passage that supported it.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Legal NLP</div><div class="notes-body"><p>I worked on a team that built a legal-document summarizer and question-answering system. We combined BM25 keyword search with FAISS semantic retrieval, then used the retrieved passages to ground generated answers. A reader could inspect the source text behind a response. The evaluation covered retrieval, summary quality, and a review exercise with legal practitioners. I received the Best Paper Presentation award for presenting the work at ETFI 2026.</p><p><strong>Tools and data</strong> · Next.js, Flask, Docker, FAISS, BM25, T5, CourtListener, RECAP, and LEDGAR.</p><div class="entry-links"><a class="text-link" href="https://doi.org/10.1109/ETFI68128.2026.11484729">Read the IEEE paper <span class="arrow northeast" aria-hidden="true"></span></a><a class="text-link" href="https://github.com/rishigikar444/LegalAI">GitHub fork <span class="arrow northeast" aria-hidden="true"></span></a></div></div></div>
+          </details>
+        </article>
+        <article class="record" id="sofiya" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Mobile engineering</span><div class="record-copy">
+              <p class="record-meta">Client delivery · Dec 2024–Mar 2025</p><h4>Sofiya Properties</h4><p class="record-blurb">I led a five-person backend team. We delivered property search, reminders, and inquiry management to a client on Android and iOS.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Mobile engineering</div><div class="notes-body"><p>I led the five-member backend team and designed the application architecture. We worked directly with the client on property listings, search and sorting, reminders, inquiry management, and customer and admin workflows. We delivered the Flutter and Firebase app to the client and launched it on Android and iOS.</p><p><strong>Tools and data</strong> · Flutter, Dart, Firebase, and Cloud Firestore.</p><a class="text-link" href="https://play.google.com/store/apps/details?id=com.sofiyaproperties.sofiya_properties">View Android listing <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article>
+        <article class="record" id="medvichar" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Applied ML</span><div class="record-copy">
+              <p class="record-meta">Healthcare ML · Prototype</p><h4>MedVichar</h4><p class="record-blurb">I brought symptom inputs, chest X-rays, and blood-smear images into a single Streamlit prototype with three distinct prediction tasks.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Applied ML</div><div class="notes-body"><p>I built a Streamlit prototype with three entry points. Users could enter symptoms, upload a chest X-ray for pneumonia classification, or supply a blood-smear image for malaria classification. The image tasks used convolutional neural networks, while the symptom workflow used text inputs. It was an early project that brought my interest in healthcare together with model development and interface design.</p><p><strong>Tools and data</strong> · Python, TensorFlow, CNNs, NLP, and Streamlit.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="fidelity-thesis" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Undergraduate thesis</span><div class="record-copy">
+              <p class="record-meta">Planned · January 2027</p><h4>Assessing the fidelity of reconstructed images</h4><p class="record-blurb">A reconstruction can look sharp and still contain a detail that was never in the original. I’m exploring whether image-quality models can help identify those cases when the original image is unavailable.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Undergraduate thesis</div><div class="notes-body"><p>I’m planning my eighth-semester thesis at the IISc Visual Computing Lab. This is the working title.</p><p>My experiments compare image-level and local patch-level estimates of perceptual quality. I’ve worked with ARNIQA and CONTRIQUE features, regression baselines, and reference-based measures for evaluation. On the small images I tested, patch-level estimates were less dependable than the whole-image estimate. That result matters because an overall quality score and confidence in a specific visual detail answer different questions.</p><p>No-reference image quality assessment, perceptual and contrastive learning, generative priors, optimization geometry, loss landscapes, latent representations, and the reliability of visual evidence.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="graphdta" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Generalization</span><div class="record-copy">
+              <p class="record-meta">Scientific ML · Ongoing research</p><h4>GraphDTA++</h4><p class="record-blurb">How well does an affinity model perform when the compound or protein is new to it?</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Generalization</div><div class="notes-body"><p>Ongoing research into how drug–target affinity models generalize to unseen compounds and proteins. I’m exploring graph and protein representations, structure-aware models, and dataset splits that expose benchmark leakage.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="authflowx" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Data structures</span><div class="record-copy">
+              <p class="record-meta">Computer science · Team simulation</p><h4>AuthFlowX</h4><p class="record-blurb">We compared five data structures for token lookups, expiry, and revocation.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Data structures</div><div class="notes-body"><p>Team-built Python simulation of OAuth token validation. We compared how an LRU cache, Bloom filter, hash table, trie, and AVL tree handled lookups, expiry, and revocation under a simulated workload.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="tradebharat" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Exchange simulator</span><div class="record-copy">
+              <p class="record-meta">Software engineering · Team project</p><h4>TradeBharat</h4><p class="record-blurb">We built an educational exchange with a live order book, order matching, and portfolio tracking.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Exchange simulator</div><div class="notes-body"><p>Team-built educational exchange simulator with order matching, a live order book, candlestick charts, a wallet, and portfolio tracking. The architecture connects Spring Boot, PostgreSQL, a React frontend, and WebSocket updates.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="ucvis" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Visual interaction</span><div class="record-copy">
+              <p class="record-meta">Computer vision · Team project</p><h4>UCVIS</h4><p class="record-blurb">We used a webcam for pose tracking, hand controls, and air drawing.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Visual interaction</div><div class="notes-body"><p>Team computer-vision project that turns an ordinary webcam into a push-up tracker, boxing-action classifier, hand-controlled interface, and air-drawing canvas. Built with MediaPipe Pose/Hands, OpenCV, and Streamlit.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="deepprovenance" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Media authenticity</span><div class="record-copy">
+              <p class="record-meta">Computer vision · Team project</p><h4>DeepProvenance</h4><p class="record-blurb">We combined spatial and frequency-domain evidence to study synthetic and manipulated media.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Media authenticity</div><div class="notes-body"><p>Team project on media authenticity. It combined spatial image features and frequency-domain signals for synthetic-image detection, with modules for locating manipulated regions and analyzing video frames.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="greenconsensus" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Consensus protocols</span><div class="record-copy">
+              <p class="record-meta">Distributed systems · Team simulation</p><h4>GreenConsensus</h4><p class="record-blurb">We studied how validator selection changes the behavior of a PBFT-style agreement process.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Consensus protocols</div><div class="notes-body"><p>Team simulation of a blockchain consensus protocol. We studied how selecting validators by reliability, stake, computational capability, and network latency affected the behavior of a PBFT-style agreement process.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="sports-analytics" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Sports analytics</span><div class="record-copy">
+              <p class="record-meta">Statistics · Team analysis</p><h4>Statistical Inference in Sports Analytics and Player Performance</h4><p class="record-blurb">We used shot and player data to examine variation in NBA shooting performance.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Sports analytics</div><div class="notes-body"><p>Team analysis of NBA player and shot data using hypothesis tests, bootstrapping, and Monte Carlo simulation to study shooting efficiency and variation in player performance.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="cultural-bias" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Language evaluation</span><div class="record-copy">
+              <p class="record-meta">Language models · Team project</p><h4>Cultural Bias Detection and Mitigation in Language Models</h4><p class="record-blurb">We compared model outputs across cultural groups and built a dashboard to inspect the differences.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Language evaluation</div><div class="notes-body"><p>Team NLP project comparing sentiment, toxicity, and embedding-based signals across model outputs, with a dashboard for examining differences across cultural groups.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="fusion" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Public repository</span><div class="record-copy">
+              <p class="record-meta">Scientific ML</p><h4>Fusion</h4><p class="record-blurb">KIBA and Davis data loaders, a graph-model training check, and a Streamlit viewer for a drug–protein knowledge graph.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Public repository</div><div class="notes-body"><a class="text-link" href="https://github.com/rishigikar444/Drug-Discovery">View repository <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article>
+        <article class="record" id="campusdao" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Public repository</span><div class="record-copy">
+              <p class="record-meta">Hackathon project</p><h4>CampusDAO on Algorand</h4><p class="record-blurb">A campus app repository pairing an Algorand smart-contract project with a web frontend.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Public repository</div><div class="notes-body"><a class="text-link" href="https://github.com/rishigikar444/campusdao-algorand">View repository <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article>
+        <article class="record" id="screener-env" data-category="Projects">
+          <details>
+            <summary><span class="record-key mono">Public repository</span><div class="record-copy">
+              <p class="record-meta">Developer tools</p><h4>Clinical Trial Screener environment</h4><p class="record-blurb">An OpenEnv test environment for checking API interactions. Its documented example echoes messages and returns a length-based reward.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Public repository</div><div class="notes-body"><a class="text-link" href="https://github.com/rishigikar444/clinical-trial-screener">View repository <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article>
+        <!-- Imported public GitHub repositories -->
+        <!-- End imported repositories --><button class="more js-control" id="more-projects" type="button" aria-controls="projects"></button></section>
+<section class="collection" id="experience" aria-labelledby="experience-name"><h3 class="collection-title" id="experience-name">Experience</h3>
+        <article class="record" id="iisc" data-category="Experience">
+          <details>
+            <summary><span class="record-key mono">Since Oct 2026</span><div class="record-copy">
+              <p class="record-meta">Visual Computing Lab · IISc Bengaluru</p><h4>Privacy in federated vision models</h4><p class="record-blurb">I study what shared model updates can reveal about training images and how to tell which details in a reconstruction are dependable.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Since Oct 2026</div><div class="notes-body"><p>Department of Computational and Data Sciences, Indian Institute of Science. Supervised by Prof. Anirban Chakraborty.</p><ul><li>I study privacy leakage in federated learning for computer vision, focusing on what shared model updates can reveal about training images.</li><li>I work with vision transformers, low-rank adaptation (LoRA), generative image models, and perceptual representations. A recurring question is whether a plausible reconstruction preserves the details of the original.</li><li>I design experiments, build evaluation and visualization tools in PyTorch, and run comparative studies and ablations on multi-GPU infrastructure managed with SLURM.</li><li>I evaluate image fidelity using structural similarity (SSIM), peak signal-to-noise ratio (PSNR), learned perceptual image patch similarity (LPIPS), and mean squared error (MSE). I’m especially interested in cases where these measures disagree with what a viewer would conclude.</li></ul></div></div>
+          </details>
+        </article>
+        <article class="record" id="radiology" data-category="Experience">
+          <details>
+            <summary><span class="record-key mono">Began Aug 2026</span><div class="record-copy">
+              <p class="record-meta">GlobalLogic, a Hitachi Group company</p><h4>AI/ML Engineer Intern, Radiology Assistant</h4><p class="record-blurb">I connected a radiologist’s click on a CT slice to a 3D lesion mask, physical measurements, and a draft report. I also built evaluation tools to check which findings survived that journey into text.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Began Aug 2026</div><div class="notes-body"><p>I worked on an on-premises radiology assistant for de-identified volumetric studies.</p><ul><li><strong>Image geometry.</strong> I mapped a clicked point from the viewer into physical space and then to the correct voxel using image origin, spacing, and orientation. The same lesion could be reopened across axial, coronal, and sagittal views.</li><li><strong>Detection.</strong> I implemented GPU-accelerated 3D morphology and multi-scale connected-component analysis in PyTorch. The workflow surfaces ranked candidate regions and 3D boxes for inspection.</li><li><strong>Segmentation.</strong> I integrated prompt-conditioned VISTA-3D segmentation, memory-bounded region-of-interest inference, and interactive mask refinement. A reviewer can correct an outline with an additional point.</li><li><strong>Reporting.</strong> I connected scan views and mask-derived measurements to a vision-language reporting workflow. I evaluated whether the resulting text mentioned the selected finding and represented its measurements accurately.</li><li><strong>Imaging infrastructure.</strong> I worked with de-identified volumetric studies, Orthanc, DICOMweb, OHIF, Cornerstone.js, and Docker. The workflow covers study ingestion, retrieval, and visualization.</li><li><strong>Delivery and 3D visualization.</strong> I worked on illustrated PDF/A reports, encrypted delivery and audit records, and converting masks into lightweight meshes for an interactive WebGL viewport.</li><li><strong>What the evaluation showed.</strong> The segmentation pipeline reached a mean 3D Dice of <strong>0.912</strong> and mean 3D IoU of <strong>0.844</strong> across a 50-case aggregate benchmark using LIDC-IDRI and Medical Segmentation Decathlon data. Of 34 classified report-error events, 18 were omitted findings. A single report could contain several errors. These figures come from the engineering evaluation.</li></ul></div></div>
+          </details>
+        </article>
+        <article class="record" id="ibab" data-category="Experience">
+          <details>
+            <summary><span class="record-key mono">Sep 2026</span><div class="record-copy">
+              <p class="record-meta">IBAB · Bengaluru</p><h4>Research Intern, Computational Epigenomics</h4><p class="record-blurb">I analyzed overlapping genomic intervals and K27 and K36 histone-mark data for a nucleosome-modeling project.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Sep 2026</div><div class="notes-body"><p>Supervised by Prof. Nithya Ramakrishnan at the Institute of Bioinformatics and Applied Biotechnology.</p><p>I worked on computational epigenomics, analyzing genomic intervals and K27 and K36 histone-mark data in a nucleosome-modeling project. My work included aligning overlapping genomic windows and analyzing parameters derived from those intervals.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="road-safety" data-category="Experience">
+          <details>
+            <summary><span class="record-key mono">14 weeks · 2026</span><div class="record-copy">
+              <p class="record-meta">Resilient India · Zero Tolerance Road Safety Program</p><h4>Road Safety Technology Intern</h4><p class="record-blurb">I built a dashboard linking 43 accident-prone locations in Ahilyanagar district to 474 safety audit records and their corrective work.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">14 weeks · 2026</div><div class="notes-body"><p>I built a web dashboard for tracking road hazards, audit findings, and remedial work. It brought together <strong>43 accident-prone locations and 474 safety audit records</strong> across Ahilyanagar district, including <strong>190 immediate-priority records</strong>. Officials could see which problem had been reported, what corrective work was due, and what photographic evidence had been recorded. The host organization was based in Nashik.</p></div></div>
+          </details>
+        </article>
+        <article class="record" id="clinical-data" data-category="Experience">
+          <details>
+            <summary><span class="record-key mono">Jun–Aug 2025</span><div class="record-copy">
+              <p class="record-meta">GlobalLogic · Pune</p><h4>AI/ML Research Intern, Clinical Data Standardization</h4><p class="record-blurb">I built parts of a clinical NLP workflow that mapped unstructured medical records to CDISC SDTM fields.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Jun–Aug 2025</div><div class="notes-body"><p>During my first GlobalLogic internship, I worked on turning unstructured electronic medical records into CDISC Study Data Tabulation Model (SDTM) datasets. I built parts of a clinical NLP workflow for extracting medical entities and mapping narrative records to standardized fields. I used retrieval-augmented generation, Hugging Face Transformers, LangChain, and Python, and worked with healthcare and engineering colleagues on testing the transformations.</p></div></div>
+          </details>
+        </article></section>
+<section class="collection" id="publications" aria-labelledby="publications-name"><h3 class="collection-title" id="publications-name">Papers</h3>
+        <article class="record" id="deepbindx-paper" data-category="Papers">
+          <details>
+            <summary><span class="record-key mono">IEEE conference paper</span><div class="record-copy">
+              <p class="record-meta">ICCTWC · April 2026</p><h4>DeepBindX: An End-to-End AI Pipeline for Drug-Target Affinity Prediction and Candidate Prioritization</h4><p class="record-blurb">Amruta Mankawade, Gaurang Mundhra, Pranit Dugad, Gaurang Dhole, <strong>Rushikesh Gaikar</strong>, and Atharva Raut.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">IEEE conference paper</div><div class="notes-body"><p>IEEE International Conference on Computing Theory and Wireless Communications, April 2026, pp. 1–7.</p><p>I proposed the project and led its design, implementation, and evaluation under Prof. Amruta Mankawade’s guidance.</p><a class="text-link" href="https://doi.org/10.1109/ICCTWC68241.2026.11583745">Read paper via DOI <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article>
+        <article class="record" id="legalai-paper" data-category="Papers">
+          <details>
+            <summary><span class="record-key mono">IEEE conference paper</span><div class="record-copy">
+              <p class="record-meta">ETFI · February 2026</p><h4>LegalAI: An AI-Powered System for Legal Document Summarization and Intelligent Query Handling</h4><p class="record-blurb">Amruta Mankawade, Gaurang Mundhra, Pranit Dugad, Gaurang Dhole, <strong>Rushikesh Gaikar</strong>, and Atharva Raut.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">IEEE conference paper</div><div class="notes-body"><p>IEEE International Conference on Emerging Technologies and Future Innovations, February 2026, pp. 1–6.</p><p>I presented our team’s work and received Best Paper Presentation in the AI-Powered Systems and Intelligent Measurements track.</p><a class="text-link" href="https://doi.org/10.1109/ETFI68128.2026.11484729">Read paper via DOI <span class="arrow northeast" aria-hidden="true"></span></a></div></div>
+          </details>
+        </article></section>
+<section class="collection" id="profile" aria-labelledby="profile-name"><h3 class="collection-title" id="profile-name">Profile</h3>
+        <article class="record" id="education" data-category="Profile">
+          <details>
+            <summary><span class="record-key mono">Education</span><div class="record-copy">
+              <p class="record-meta">Vishwakarma Institute of Technology, Pune</p><h4>B.Tech in Artificial Intelligence and Data Science</h4><p class="record-blurb">Final year. Expected graduation in May 2027. CGPA of 9.22/10 through semester six.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Education</div><div class="notes-body"><p>2023–2027. Affiliated with Savitribai Phule Pune University.</p><ul><li>CGPA of <strong>9.22/10 through semester six</strong>, covering 138 earned credits. Semester five SGPA was 9.38 and semester six was 9.46.</li><li>Recognized among the <strong>top five students on the first-year Dean’s List</strong>.</li><li>Selected grades include A+ in Machine Learning, Statistical Inference, Web Technology, Computer Network, and Engineering Design and Innovation V and VI. Additional coursework includes Deep Learning, Data Structures, Operating Systems, Complexity Algorithms, and Software Design and Methodologies.</li><li>Faculty connected to my work include Prof. Amruta Mankawade, who guided DeepBindX and LegalAI, and Prof. Zarinabegam Kasimali Mundargi, who taught Statistical Inference and Deep Learning.</li></ul></div></div>
+          </details>
+        </article>
+        <article class="record" id="leadership" data-category="Profile">
+          <details>
+            <summary><span class="record-key mono">Campus &amp; community</span><div class="record-copy">
+              <p class="record-meta">IEEE Student Branch · VIT Pune</p><h4>Leadership, speaking, and community</h4><p class="record-blurb">As branch secretary, I helped run a year of talks, workshops, and hackathons that reached more than 1,000 students.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Campus &amp; community</div><div class="notes-body"><ul><li><strong>Secretary, IEEE Student Branch, VIT Pune · 2025–26.</strong> I helped run the branch’s year-round program of technical talks, workshops, and hackathons. The program reached more than 1,000 students.</li><li><strong>IEEE Tech Summit host.</strong> I hosted the summit and coordinated workshops attended by more than 300 students from multiple colleges.</li><li><strong>School outreach.</strong> I helped organize a technology outreach event for more than 250 students in grades 5–8.</li><li><strong>Earlier IEEE roles.</strong> My branch experience included event curation and service on the Management Executive Committee during 2024–25.</li><li><strong>App Development Team.</strong> I led a five-member backend team from client requirements through delivery of the Sofiya Properties mobile app.</li><li><strong>Other campus involvement.</strong> I participated in VIT Pune’s Student Council/EPEC, spent two years involved in V-EDC entrepreneurship activities, and participated in Model United Nations.</li></ul></div></div>
+          </details>
+        </article>
+        <article class="record" id="awards" data-category="Profile">
+          <details>
+            <summary><span class="record-key mono">Recognition</span><div class="record-copy">
+              <p class="record-meta">Recognition &amp; credentials</p><h4>Awards and continuing education</h4><p class="record-blurb">Best Paper Presentation at ETFI 2026, first-year Dean’s List, and professional coursework in ML and software engineering.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Recognition</div><div class="notes-body"><dl class="fact-list"><div><dt>Best Paper Presentation</dt><dd>LegalAI, ETFI 2026, AI-Powered Systems and Intelligent Measurements track, DES Pune University, February 2026</dd></div><div><dt>Smart India Hackathon 2025</dt><dd>Winning team in the internal VIT Pune selection round</dd></div><div><dt>GDSC TensorFiesta 2024</dt><dd>Third of 58 projects with team Code Crusaders</dd></div><div><dt>First-year Dean’s List</dt><dd>Top five students, VIT Pune</dd></div><div><dt>Supervised Machine Learning: Regression and Classification</dt><dd>Andrew Ng course, May 2024. <a href="https://www.coursera.org/account/accomplishments/verify/W6S4EVTW2T5A">Credential</a></dd></div><div><dt>Fundamentals of Deep Learning</dt><dd>NVIDIA, September 2024. <a href="https://learn.nvidia.com/certificates?id=g1A7H-f6SPmkaeGG5g3WdA">Credential</a></dd></div><div><dt>IBM DevOps and Software Engineering Professional Certificate</dt><dd>15-course program, April 2026. <a href="https://coursera.org/verify/professional-cert/RB4EN85TKDHT">Credential</a></dd></div></dl></div></div>
+          </details>
+        </article>
+        <article class="record" id="skills" data-category="Profile">
+          <details>
+            <summary><span class="record-key mono">Toolkit</span><div class="record-copy">
+              <p class="record-meta">Methods, software &amp; infrastructure</p><h4>Technical skills</h4><p class="record-blurb">From DICOM viewers and PyTorch evaluation code to graph models, retrieval systems, and reproducible experiment sweeps.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Toolkit</div><div class="notes-body"><dl class="fact-list"><div><dt>ML and scientific computing</dt><dd>Python, PyTorch, TensorFlow, scikit-learn, NumPy, pandas, ablation studies, regression, cross-validation, and reproducible experiment design</dd></div><div><dt>Computer vision and generative models</dt><dd>CNNs, vision transformers, vision-language models, StyleGAN2-ADA, VAEs, normalizing flows, OpenCV, MediaPipe, contrastive learning, and self-supervised learning</dd></div><div><dt>Image quality and privacy research</dt><dd>Federated learning, LoRA, generative priors, loss-landscape analysis, ARNIQA, CONTRIQUE, SSIM, PSNR, LPIPS, and perceptual feature regression</dd></div><div><dt>Medical imaging</dt><dd>DICOM/DICOMweb, Orthanc, OHIF, Cornerstone.js, MONAI, VISTA-3D, promptable segmentation, spatial geometry, Dice/IoU, RadGraph F1, and GREEN</dd></div><div><dt>Language and retrieval</dt><dd>Hugging Face Transformers, LangChain, retrieval-augmented generation, BM25, FAISS, T5, clinical NLP, and source-grounded text generation</dd></div><div><dt>Graph and scientific ML</dt><dd>PyTorch Geometric, RDKit, DeepChem, graph neural networks, knowledge graphs, protein language models, and cross-attention</dd></div><div><dt>Software and data</dt><dd>Python, Java, C, C++, JavaScript, Dart, SQL, R, Go, HTML/CSS, Flutter, React Native, Next.js, Flask, Streamlit, Firebase, PostgreSQL, MySQL, and MongoDB</dd></div><div><dt>Infrastructure</dt><dd>Docker, Git/GitHub, SLURM, multi-GPU experiment sweeps, Jupyter, Google Colab, AWS, and Google Cloud</dd></div></dl></div></div>
+          </details>
+        </article>
+        <article class="record" id="biography" data-category="Profile">
+          <details>
+            <summary><span class="record-key mono">Biography</span><div class="record-copy">
+              <p class="record-meta">Girnare · Pune · Bengaluru</p><h4>About Rushi</h4><p class="record-blurb">I’m Rushi, a final-year AI and Data Science student from Girnare, a village in Maharashtra’s Nashik district. I grew up in the village, went to an ICSE school in the city, and later moved to Pune for engineering. Growing up, a trip to see a specialist could take three to four hours. That experience still shapes which engineering problems I want to spend time on.</p>
+            </div><span class="expand" aria-hidden="true"></span></summary>
+            <div class="record-detail"><div class="notes-label mono">Biography</div><div class="notes-body"><p>One moment at GlobalLogic captures what interests me about ML. I’d helped build a radiology assistant that could take a click on a scan, outline the lesion in 3D, and measure it. We gave the reporting model the relevant views and measurements. It still wrote a convincing draft that left the lesion out. I wanted to know how to catch that failure while the evidence was still on the screen.</p><p>I now work on a related question at IISc. When an image reconstructed from a model update looks convincing, how much of what I see came from the original image? I like designing experiments around questions like that. I also enjoy the engineering around them, from writing evaluation code to building an interface someone can actually use.</p><p>Outside the lab, I’ve hosted the IEEE Tech Summit, led a student backend team on a client app, and helped bring technology workshops to school students. In the long run, I want to build a healthcare technology company that makes dependable ML tools accessible in places like the one I grew up in.</p><p>Full name: Rushikesh Tanaji Gaikar.</p></div></div>
+          </details>
+        </article></section>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow"><span class="square" aria-hidden="true"></span>Get in touch</p><h2 id="contact-title">What are you <em>working on?</em></h2><p>I’d love to hear from people working on computer vision, ML privacy, or medical imaging.</p></div>
+      <div class="contact-links"><a href="mailto:rushigaikar4444@gmail.com">rushigaikar4444@gmail.com <span class="arrow northeast" aria-hidden="true"></span></a><a href="https://github.com/rishigikar444">GitHub <span class="arrow northeast" aria-hidden="true"></span></a><a href="https://linkedin.com/in/rushikeshgaikar444">LinkedIn <span class="arrow northeast" aria-hidden="true"></span></a></div>
+    </section>
+  </main>
+  <footer class="frame footer"><span class="footer-name">Rushikesh Gaikar</span><a href="#top">Back to top <span class="arrow up" aria-hidden="true"></span></a></footer>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-heading"><h2 id="search-title">Search the index<span>.</span></h2><button class="close-btn" type="button" aria-label="Close search" id="search-close">×</button></div>
+    <label class="search-field"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Search projects, roles, papers, and profile</span><input id="query" type="search" placeholder="Try radiology, PyTorch, or IEEE" autocomplete="off"></label>
+    <p id="search-status" class="mono" role="status"></p><div id="results"></div>
+  </dialog>
+</body>
+</html>
